@@ -1,0 +1,60 @@
+<div class="contact-wrap">
+
+    <div class="contact-hero">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you</p>
+    </div>
+
+    <div class="contact-main">
+        <div class="contact-left">
+            <div class="info-card">
+                <span class="info-icon">📧</span>
+                <div><b>Email</b><span>hello@skinora.com</span></div>
+            </div>
+            <div class="info-card">
+                <span class="info-icon">📞</span>
+                <div><b>Phone</b><span>+91 98765 43210</span></div>
+            </div>
+            <div class="info-card">
+                <span class="info-icon">📍</span>
+                <div><b>Address</b><span>Satara, Maharashtra</span></div>
+            </div>
+            <div class="info-card">
+                <span class="info-icon">🕒</span>
+                <div><b>Working Hours</b><span>Mon - Sat: 9:00 AM - 6:00 PM</span></div>
+            </div>
+        </div>
+
+        <div class="contact-form-box">
+            <h2>Send us a message</h2>
+
+            <label>Name</label>
+            <input #nameInput type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input #emailInput type="email" placeholder="Enter your email">
+
+            <label>Message</label>
+            <textarea #msgInput rows="4" placeholder="Write your message here..."></textarea>
+
+            <div *ngIf="sent" class="success-box">
+                ✅ Message Sent Successfully! Amhi lavkarach contact karu.
+            </div>
+
+            <button class="send-btn" (click)="sendMessage(nameInput, emailInput, msgInput)">
+                Send Message
+            </button>
+        </div>
+    </div>
+
+    <div class="map-box">
+        <h3>Find us here</h3>
+        <a href="https://www.google.com/maps/search/?api=1&query=Satara,Maharashtra" target="_blank" class="map-link">
+            <img src="https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XLgXQJyvQE6GF7taDRQzTg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=69.07433&pitch=0&thumbfov=100"
+                alt="Satara Location" class="map-img">
+            <span class="map-badge">📍 View on Google Maps</span>
+        </a>
+        <p class="map-text">📍 Satara, Maharashtra</p>
+    </div>
+
+</div>

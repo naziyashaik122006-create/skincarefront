@@ -1,0 +1,29 @@
+<div class="navbar">
+  <h2 class="logo" (click)="showPage('home')">✨ SKINORA</h2>
+  <div class="nav-links">
+    <span [class.active]="page==='home'" (click)="showPage('home')">Home</span>
+    <span [class.active]="page==='shop'" (click)="showPage('shop')">Shop</span>
+    <span [class.active]="page==='about'" (click)="showPage('about')">About</span>
+    <span [class.active]="page==='contact'" (click)="showPage('contact')">Contact</span>
+    <span [class.active]="page==='quiz'" (click)="showPage('quiz')">🧪 Skin Test</span>
+    <span [class.active]="page==='cart'" (click)="showPage('cart')">🛒 Cart ({{cart.items.length}})</span>
+
+    <span *ngIf="!isLoggedIn" [class.active]="page==='signup'" (click)="showPage('signup')">Register</span>
+    <span *ngIf="!isLoggedIn" [class.active]="page==='login'" (click)="showPage('login')">Login</span>
+
+    <span *ngIf="isLoggedIn">Hi, {{userName}} 👋</span>
+    <span *ngIf="isLoggedIn" (click)="logout()">Logout</span>
+  </div>
+</div>
+
+<app-home *ngIf="page==='home'" (go)="page=$event"></app-home>
+<app-shop *ngIf="page==='shop'"></app-shop>
+<app-about *ngIf="page==='about'"></app-about>
+<app-contact *ngIf="page==='contact'"></app-contact>
+<app-skin-test *ngIf="page==='quiz'"></app-skin-test>
+<app-cart *ngIf="page==='cart'"></app-cart>
+<app-login *ngIf="page==='login'"></app-login>
+<app-signup *ngIf="page==='signup'"></app-signup>
+<app-admin *ngIf="page==='admin'"></app-admin>
+
+<div class="footer">© 2026 SKINORA | Satara, Maharashtra | Instagram | hello@skinora.com</div>

@@ -1,0 +1,135 @@
+<div class="admin-layout">
+    <div class="sidebar">
+        <h2>✨ SKIN<span>ORA</span></h2>
+        <div class="admin-panel">ADMIN PANEL</div>
+        <div class="menu">
+            <div [class.active]="tab==='dashboard'" (click)="tab='dashboard'">📊 Dashboard</div>
+            <div [class.active]="tab==='orders'" (click)="tab='orders'">📦 Orders</div>
+            <div [class.active]="tab==='products'" (click)="tab='products'">🛍️ Products</div>
+            <div [class.active]="tab==='customers'" (click)="tab='customers'">👥 Customers</div>
+            <div [class.active]="tab==='messages'" (click)="tab='messages'">💬 Messages</div>
+            <div [class.active]="tab==='settings'" (click)="tab='settings'">⚙️ Settings</div>
+            <div class="back" (click)="goHome()">← Back to Website</div>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <span>Hi Admin 👋</span>
+            <span class="logout" (click)="goHome()">Logout</span>
+        </div>
+
+        <div *ngIf="tab==='dashboard'">
+            <h3 class="title">Dashboard</h3>
+            <div class="stat-grid">
+                <div class="stat-card"><span>Total Revenue</span>
+                    <h2>₹ {{ totalRevenue | number }}</h2>
+                </div>
+                <div class="stat-card"><span>Total Orders</span>
+                    <h2>{{ orders.length }}</h2>
+                </div>
+                <div class="stat-card"><span>Total Products</span>
+                    <h2>{{ products.length }}</h2>
+                </div>
+                <div class="stat-card"><span>Total Customers</span>
+                    <h2>{{ customers.length }}</h2>
+                </div>
+            </div>
+            <div class="box">
+                <h3>Recent Orders</h3>
+                <table>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr *ngFor="let o of orders.slice(0,5)">
+                        <td>#{{ o.id }}</td>
+                        <td>{{ o.name }}</td>
+                        <td>₹ {{ o.total | number }}</td>
+                        <td><span class="badge">{{ o.status }}</span></td>
+                    </tr>
+                </table>
+                <p *ngIf="orders.length===0">No orders yet.</p>
+            </div>
+        </div>
+
+        <div *ngIf="tab==='orders'">
+            <h3 class="title">Orders</h3>
+            <div class="box">
+                <table>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr *ngFor="let o of orders">
+                        <td>#{{ o.id }}</td>
+                        <td>{{ o.name }}</td>
+                        <td>₹ {{ o.total | number }}</td>
+                        <td><span class="badge">{{ o.status }}</span></td>
+                    </tr>
+                </table>
+                <p *ngIf="orders.length===0">No orders yet.</p>
+            </div>
+        </div>
+
+        <div *ngIf="tab==='products'">
+            <h3 class="title">Products</h3>
+            <form class="add-form" (submit)="addProduct(); $event.preventDefault()">
+                <input [(ngModel)]="newName" name="n" placeholder="Product Name" required>
+                <input [(ngModel)]="newPrice" name="p" type="number" placeholder="Price ₹" required>
+                <input [(ngModel)]="newImg" name="i" placeholder="Image URL">
+                <select [(ngModel)]="newCat" name="c">
+                    <option>Face Care</option>
+                    <option>Body Care</option>
+                    <option>Hair Care</option>
+                </select>
+                <button type="submit">+ Add Product</button>
+            </form>
+            <div class="prod-grid">
+                <div class="prod-card" *ngFor="let p of products">
+                    <img [src]="p.img" alt="">
+                    <b>{{ p.name }}</b><br>₹ {{ p.price | number }}<br><br>
+                    <!-- ITHECH FIX KELA - i chya jaghi p.id -->
+                    <button class="del" (click)="deleteProduct(p.id)">Delete</button>
+                </div>
+            </div>
+            <p *ngIf="products.length===0">No products yet. Add one above! 💖</p>
+        </div>
+
+        <div *ngIf="tab==='customers'">
+            <h3 class="title">Customers</h3>
+            <div class="box">
+                <table>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                    </tr>
+                    <tr *ngFor="let c of customers">
+                        <td>{{ c.name }}</td>
+                        <td>{{ c.email }}</td>
+                    </tr>
+                </table>
+                <p *ngIf="customers.length===0">No customers yet.</p>
+            </div>
+        </div>
+
+        <div *ngIf="tab==='messages'">
+            <h3 class="title">Messages</h3>
+            <div class="box">
+                <p *ngFor="let m of messages">💬 <b>{{ m.name }}:</b> {{ m.msg }}</p>
+                <p *ngIf="messages.length===0">No messages yet.</p>
+            </div>
+        </div>
+
+        <div *ngIf="tab==='settings'">
+            <h3 class="title">Settings</h3>
+            <div class="box">
+                <p>Store Name: SKINORA<br>Location: Satara, Maharashtra<br>Support: hello@skinora.com</p>
+            </div>
+        </div>
+    </div>
+</div>

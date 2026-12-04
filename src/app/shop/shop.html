@@ -1,0 +1,466 @@
+<div class="shop-wrap">
+    <h2 class="shop-title">Shop All Products</h2>
+
+    <div class="filter-row">
+        <button [class.active]="filter==='All'" (click)="filter='All'">All (6)</button>
+        <button [class.active]="filter==='Face Wash'" (click)="filter='Face Wash'">Face Wash (10)</button>
+        <button [class.active]="filter==='Serum'" (click)="filter='Serum'">Serum (10)</button>
+        <button [class.active]="filter==='Moisturizer'" (click)="filter='Moisturizer'">Moisturizer (10)</button>
+        <button [class.active]="filter==='Toner'" (click)="filter='Toner'">Toner (10)</button>
+        <button [class.active]="filter==='Cream'" (click)="filter='Cream'">Cream (10)</button>
+        <button [class.active]="filter==='Sunscreen'" (click)="filter='Sunscreen'">Sunscreen (10)</button>
+    </div>
+
+    <!-- ===== HECH DIV BADALLA - 5+5 SATHI ===== -->
+    <div class="shop-grid" [ngClass]="{'grid-3': filter==='All', 'grid-5': filter!=='All'}">
+
+        <!-- ===== FACE WASH ===== -->
+        <div class="shop-card" *ngIf="filter==='All' || filter==='Face Wash'"
+            (click)="openProduct('Hydra Face Wash',199,'https://houseofbeautyindia.com/cdn/shop/files/HobHydraBrightFaceWash30ML_1.jpg?v=1760083492&width=1000')">
+            <img src="https://houseofbeautyindia.com/cdn/shop/files/HobHydraBrightFaceWash30ML_1.jpg?v=1760083492&width=1000">
+            <h3>Hydra Face Wash</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 199</p>
+            <button (click)="cart.add({name:'Hydra Face Wash', price:199, img:'https://houseofbeautyindia.com/cdn/shop/files/HobHydraBrightFaceWash30ML_1.jpg?v=1760083492&width=1000'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Neem Face Wash',179,'https://agorabasket.in/wp-content/uploads/2026/03/WhatsAppImage2026-03-24at17.13.24.jpeg')">
+            <img src="https://agorabasket.in/wp-content/uploads/2026/03/WhatsAppImage2026-03-24at17.13.24.jpeg">
+            <h3>Neem Face Wash</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 179</p><button (click)="cart.add({name:'Neem Face Wash', price:179, img:'https://agorabasket.in/wp-content/uploads/2026/03/WhatsAppImage2026-03-24at17.13.24.jpeg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Aloe Face Wash',159,'https://www.srisritattva.com/cdn/shop/files/product_name_copy.png?v=1779340234&width=1445')">
+            <img src="https://www.srisritattva.com/cdn/shop/files/product_name_copy.png?v=1779340234&width=1445">
+            <h3>Aloe Face Wash</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 159</p><button (click)="cart.add({name:'Aloe Face Wash', price:159, img:'https://www.srisritattva.com/cdn/shop/files/product_name_copy.png?v=1779340234&width=1445'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Charcoal Face Wash',219,'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTayHy31CkOpCRdDghFJ9nxnzDvSJx97l9ltNUqD1ScHFVffyQqmFd-M4A&s=10')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTayHy31CkOpCRdDghFJ9nxnzDvSJx97l9ltNUqD1ScHFVffyQqmFd-M4A&s=10">
+            <h3>Charcoal Face Wash</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 219</p><button (click)="cart.add({name:'Charcoal Face Wash', price:219, img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTayHy31CkOpCRdDghFJ9nxnzDvSJx97l9ltNUqD1ScHFVffyQqmFd-M4A&s=10'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Vitamin C Face Wash',249,'https://awpl-kycdocs.s3.ap-south-1.amazonaws.com/upload1/product/_T28033_863620.jpg')">
+            <img src="https://awpl-kycdocs.s3.ap-south-1.amazonaws.com/upload1/product/_T28033_863620.jpg">
+            <h3>Vitamin C Face Wash</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 249</p><button (click)="cart.add({name:'Vitamin C Face Wash', price:249, img:'https://awpl-kycdocs.s3.ap-south-1.amazonaws.com/upload1/product/_T28033_863620.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Rose Face Wash',189,'https://www.beautynearth.com/wp-content/uploads/2022/08/Himalayan-Rose-Facewash-v2.jpg')">
+            <img src="https://www.beautynearth.com/wp-content/uploads/2022/08/Himalayan-Rose-Facewash-v2.jpg">
+            <h3>Rose Face Wash</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 189</p><button (click)="cart.add({name:'Rose Face Wash', price:189, img:'https://www.beautynearth.com/wp-content/uploads/2022/08/Himalayan-Rose-Facewash-v2.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Tea Tree Face Wash',229,'https://purerootsherbals.in/cdn/shop/files/2_1_08b8cd88-d9dd-4341-b4b0-5f41e2cdb3eb.webp?v=1789384180')">
+            <img src="https://purerootsherbals.in/cdn/shop/files/2_1_08b8cd88-d9dd-4341-b4b0-5f41e2cdb3eb.webp?v=1789384180">
+            <h3>Tea Tree Face Wash</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 229</p><button (click)="cart.add({name:'Tea Tree Face Wash', price:229, img:'https://purerootsherbals.in/cdn/shop/files/2_1_08b8cd88-d9dd-4341-b4b0-5f41e2cdb3eb.webp?v=1789384180'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Papaya Face Wash',199,'https://5.imimg.com/data5/ANDROID/Default/2026/5/610907759/BU/UJ/OH/123990460/product-jpeg.jpg')">
+            <img src="https://5.imimg.com/data5/ANDROID/Default/2026/5/610907759/BU/UJ/OH/123990460/product-jpeg.jpg">
+            <h3>Papaya Face Wash</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 199</p><button (click)="cart.add({name:'Papaya Face Wash', price:199, img:'https://5.imimg.com/data5/ANDROID/Default/2026/5/610907759/BU/UJ/OH/123990460/product-jpeg.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Cucumber Face Wash',169,'https://7daysnatural.in/cdn/shop/files/7DAYSNATURALCUCUMBERFACEWASH.jpg?v=1781778550')">
+            <img src="https://7daysnatural.in/cdn/shop/files/7DAYSNATURALCUCUMBERFACEWASH.jpg?v=1781778550">
+            <h3>Cucumber Face Wash</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 169</p><button (click)="cart.add({name:'Cucumber Face Wash', price:169, img:'https://7daysnatural.in/cdn/shop/files/7DAYSNATURALCUCUMBERFACEWASH.jpg?v=1781778550'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Face Wash'"
+            (click)="openProduct('Oily Skin Face Wash',239,'https://plumgoodness.com/cdn/shop/files/Listing_1st_Tile_GT_FW_150ml_1001x1001_px.webp?v=1779351297&width=1001')">
+            <img src="https://plumgoodness.com/cdn/shop/files/Listing_1st_Tile_GT_FW_150ml_1001x1001_px.webp?v=1779351297&width=1001">
+            <h3>Oily Skin Face Wash</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 239</p><button (click)="cart.add({name:'Oily Skin Face Wash', price:239, img:'https://plumgoodness.com/cdn/shop/files/Listing_1st_Tile_GT_FW_150ml_1001x1001_px.webp?v=1779351297&width=1001'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+        <!-- ===== SERUM ===== -->
+        <div class="shop-card" *ngIf="filter==='All' || filter==='Serum'"
+            (click)="openProduct('Vitamin C Serum',499,'https://www.thenaturalwash.com/cdn/shop/files/vitamin_c_serum_1.jpg?v=1769665589')">
+            <img src="https://www.thenaturalwash.com/cdn/shop/files/vitamin_c_serum_1.jpg?v=1769665589">
+            <h3>Vitamin C Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 499</p><button (click)="cart.add({name:'Vitamin C Serum', price:499, img:'https://www.thenaturalwash.com/cdn/shop/files/vitamin_c_serum_1.jpg?v=1769665589'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Hyaluronic Serum',549,'https://www.buywow.in/cdn-cgi/image/format=auto,quality=82,width=1000/https://media.buywow.in/wow-skin-science/pdp/hyaluronic-serum-ingredients-v1.jpg')">
+            <img src="https://www.buywow.in/cdn-cgi/image/format=auto,quality=82,width=1000/https://media.buywow.in/wow-skin-science/pdp/hyaluronic-serum-ingredients-v1.jpg">
+            <h3>Hyaluronic Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 549</p><button (click)="cart.add({name:'Hyaluronic Serum', price:549, img:'https://www.buywow.in/cdn-cgi/image/format=auto,quality=82,width=1000/https://media.buywow.in/wow-skin-science/pdp/hyaluronic-serum-ingredients-v1.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Retinol Serum',599,'https://organixmantra.in/cdn/shop/files/organix_mantra_retinol_3_rosehip_argan_serum_30ml_bottle_1-1.jpg?v=1792570484')">
+            <img src="https://organixmantra.in/cdn/shop/files/organix_mantra_retinol_3_rosehip_argan_serum_30ml_bottle_1-1.jpg?v=1792570484">
+            <h3>Retinol Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 599</p><button (click)="cart.add({name:'Retinol Serum', price:599, img:'https://organixmantra.in/cdn/shop/files/organix_mantra_retinol_3_rosehip_argan_serum_30ml_bottle_1-1.jpg?v=1792570484'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Niacinamide Serum',449,'https://juicychemistry.com/cdn/shop/files/10_Niacinamide_2_EctoinSerum_1500x1500px_1_aeba6352-a81b-49e0-acc6-583e6cbd1081.jpg?v=1783345633&width=1500')">
+            <img src="https://juicychemistry.com/cdn/shop/files/10_Niacinamide_2_EctoinSerum_1500x1500px_1_aeba6352-a81b-49e0-acc6-583e6cbd1081.jpg?v=1783345633&width=1500">
+            <h3>Niacinamide Serum</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 449</p><button (click)="cart.add({name:'Niacinamide Serum', price:449, img:'https://juicychemistry.com/cdn/shop/files/10_Niacinamide_2_EctoinSerum_1500x1500px_1_aeba6352-a81b-49e0-acc6-583e6cbd1081.jpg?v=1783345633&width=1500'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Vitamin E Serum',399,'https://m.media-amazon.com/images/I/71ymgzOuR1L._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/71ymgzOuR1L._AC_UF1000,1000_QL80_.jpg">
+            <h3>Vitamin E Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 399</p><button (click)="cart.add({name:'Vitamin E Serum', price:399, img:'https://m.media-amazon.com/images/I/71ymgzOuR1L._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Glow Serum',479,'https://heavenlyhome.in/wp-content/uploads/2023/09/GLOW-SERUM.webp')">
+            <img src="https://heavenlyhome.in/wp-content/uploads/2023/09/GLOW-SERUM.webp">
+            <h3>Glow Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 479</p><button (click)="cart.add({name:'Glow Serum', price:479, img:'https://heavenlyhome.in/wp-content/uploads/2023/09/GLOW-SERUM.webp'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Anti-Aging Serum',649,'https://ghorganics.in/cdn/shop/files/DSC01096.jpg?v=1750072454&width=1946')">
+            <img src="https://ghorganics.in/cdn/shop/files/DSC01096.jpg?v=1750072454&width=1946">
+            <h3>Anti-Aging Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 649</p><button (click)="cart.add({name:'Anti-Aging Serum', price:649, img:'https://ghorganics.in/cdn/shop/files/DSC01096.jpg?v=1750072454&width=1946'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Brightening Serum',529,'https://cdn.shopify.com/s/files/1/2393/2199/files/OZiva_Gluta_Serum_-_PDP_-_For_OZiva_team_-_Final_GBS_2_d0486174-6de2-458f-a81c-c2ead51c060a_800X800.jpg')">
+            <img src="https://cdn.shopify.com/s/files/1/2393/2199/files/OZiva_Gluta_Serum_-_PDP_-_For_OZiva_team_-_Final_GBS_2_d0486174-6de2-458f-a81c-c2ead51c060a_800X800.jpg">
+            <h3>Brightening Serum</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 529</p><button (click)="cart.add({name:'Brightening Serum', price:529, img:'https://cdn.shopify.com/s/files/1/2393/2199/files/OZiva_Gluta_Serum_-_PDP_-_For_OZiva_team_-_Final_GBS_2_d0486174-6de2-458f-a81c-c2ead51c060a_800X800.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Rosehip Serum',459,'https://m.media-amazon.com/images/I/71i6Y6WB0UL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/71i6Y6WB0UL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Rosehip Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 459</p><button (click)="cart.add({name:'Rosehip Serum', price:459, img:'https://m.media-amazon.com/images/I/71i6Y6WB0UL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Serum'"
+            (click)="openProduct('Peptide Serum',579,'https://m.media-amazon.com/images/I/71nxRJeK5OL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/71nxRJeK5OL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Peptide Serum</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 579</p><button (click)="cart.add({name:'Peptide Serum', price:579, img:'https://m.media-amazon.com/images/I/71nxRJeK5OL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+        <!-- ===== MOISTURIZER ===== -->
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Aloe Moisturizer',249,'https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1600,h_1067/https://alomar-health.com/wp-content/uploads/2026/10/alomar-aloe-vera-gel-or-aloe-cream.jpg')">
+            <img src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1600,h_1067/https://alomar-health.com/wp-content/uploads/2026/10/alomar-aloe-vera-gel-or-aloe-cream.jpg">
+            <h3>Aloe Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 249</p><button (click)="cart.add({name:'Aloe Moisturizer', price:249, img:'https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1600,h_1067/https://alomar-health.com/wp-content/uploads/2026/10/alomar-aloe-vera-gel-or-aloe-cream.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Shea Moisturizer',329,'https://olamor.in/cdn/shop/files/Page_21.1_2.jpg?v=1779277282')">
+            <img src="https://olamor.in/cdn/shop/files/Page_21.1_2.jpg?v=1779277282">
+            <h3>Shea Moisturizer</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 329</p><button (click)="cart.add({name:'Shea Moisturizer', price:329, img:'https://olamor.in/cdn/shop/files/Page_21.1_2.jpg?v=1779277282'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Gel Moisturizer',279,'https://m.media-amazon.com/images/I/61hQMzl2kTL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/61hQMzl2kTL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Gel Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 279</p><button (click)="cart.add({name:'Gel Moisturizer', price:279, img:'https://m.media-amazon.com/images/I/61hQMzl2kTL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Oil Free Moisturizer',319,'https://thedermaco.com/cdn/shop/files/1_PDP_ac113fc4-e7de-4055-93aa-bb78704169a3.jpg?v=1767870741')">
+            <img src="https://thedermaco.com/cdn/shop/files/1_PDP_ac113fc4-e7de-4055-93aa-bb78704169a3.jpg?v=1767870741">
+            <h3>Oil Free Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 319</p><button (click)="cart.add({name:'Oil Free Moisturizer', price:319, img:'https://thedermaco.com/cdn/shop/files/1_PDP_ac113fc4-e7de-4055-93aa-bb78704169a3.jpg?v=1767870741'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Night Moisturizer',349,'https://pureelements.in/wp-content/uploads/2022/05/Age-Defying-Night-Cream-5-scaled.webp')">
+            <img src="https://pureelements.in/wp-content/uploads/2022/05/Age-Defying-Night-Cream-5-scaled.webp">
+            <h3>Night Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 349</p><button (click)="cart.add({name:'Night Moisturizer', price:349, img:'https://pureelements.in/wp-content/uploads/2022/05/Age-Defying-Night-Cream-5-scaled.webp'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Day Moisturizer',289,'https://media.thebodyshop.in/media/catalog/product/1/0/1026966_vitamin_e_day_cream_50ml_brnz_nw_inaehps063_-_copy_whce8zchuyxgrdss.jpg')">
+            <img src="https://media.thebodyshop.in/media/catalog/product/1/0/1026966_vitamin_e_day_cream_50ml_brnz_nw_inaehps063_-_copy_whce8zchuyxgrdss.jpg">
+            <h3>Day Moisturizer</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 289</p><button (click)="cart.add({name:'Day Moisturizer', price:289, img:'https://media.thebodyshop.in/media/catalog/product/1/0/1026966_vitamin_e_day_cream_50ml_brnz_nw_inaehps063_-_copy_whce8zchuyxgrdss.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Rose Moisturizer',269,'https://brownliving.in/cdn/shop/products/shukr-rose-cream-ros-ski-222-nam-face-cream-brown-living-156865.jpg?v=1744269145')">
+            <img src="https://brownliving.in/cdn/shop/products/shukr-rose-cream-ros-ski-222-nam-face-cream-brown-living-156865.jpg?v=1744269145">
+            <h3>Rose Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 269</p><button (click)="cart.add({name:'Rose Moisturizer', price:269, img:'https://brownliving.in/cdn/shop/products/shukr-rose-cream-ros-ski-222-nam-face-cream-brown-living-156865.jpg?v=1744269145'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Coconut Moisturizer',259,'https://m.media-amazon.com/images/I/615rF4vEGSL.jpg')">
+            <img src="https://m.media-amazon.com/images/I/615rF4vEGSL.jpg">
+            <h3>Coconut Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 259</p><button (click)="cart.add({name:'Coconut Moisturizer', price:259, img:'https://m.media-amazon.com/images/I/615rF4vEGSL.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Moisturizer'"
+            (click)="openProduct('Ceramide Moisturizer',399,'https://cdn.shopify.com/s/files/1/0977/9970/0779/files/BBBCB383-CAA3-4040-981C-96DA4FA462E7.jpg?v=1778589075')">
+            <img src="https://cdn.shopify.com/s/files/1/0977/9970/0779/files/BBBCB383-CAA3-4040-981C-96DA4FA462E7.jpg?v=1778589075">
+            <h3>Ceramide Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 399</p><button (click)="cart.add({name:'Ceramide Moisturizer', price:399, img:'https://cdn.shopify.com/s/files/1/0977/9970/0779/files/BBBCB383-CAA3-4040-981C-96DA4FA462E7.jpg?v=1778589075'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+        <!-- ===== TONER ===== -->
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Cucumber Toner',219,'https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/18771708/2025/5/10/25150409-54f2-47f3-9481-06d33e18eb3b1746870575147-Aryanveda-Cucumber-Face-Toner-with-Cucumber--Aloevera-Juice--1.jpg')">
+            <img src="https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/18771708/2025/5/10/25150409-54f2-47f3-9481-06d33e18eb3b1746870575147-Aryanveda-Cucumber-Face-Toner-with-Cucumber--Aloevera-Juice--1.jpg">
+            <h3>Cucumber Toner</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 219</p><button (click)="cart.add({name:'Cucumber Toner', price:219, img:'https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/18771708/2025/5/10/25150409-54f2-47f3-9481-06d33e18eb3b1746870575147-Aryanveda-Cucumber-Face-Toner-with-Cucumber--Aloevera-Juice--1.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Green Tea Toner',229,'https://assets.myntassets.com/assets/images/2025/SEPTEMBER/30/YhZe7vtm_0705de2ad8fc4dec8ab91b8b142432f7.jpg')">
+            <img src="https://assets.myntassets.com/assets/images/2025/SEPTEMBER/30/YhZe7vtm_0705de2ad8fc4dec8ab91b8b142432f7.jpg">
+            <h3>Green Tea Toner</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 229</p><button (click)="cart.add({name:'Green Tea Toner', price:229, img:'https://assets.myntassets.com/assets/images/2025/SEPTEMBER/30/YhZe7vtm_0705de2ad8fc4dec8ab91b8b142432f7.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Witch Hazel Toner',239,'https://ultrapurelabs.ie/cdn/shop/files/witch_hazel_skin_benefits.png?v=1772546792')">
+            <img src="https://ultrapurelabs.ie/cdn/shop/files/witch_hazel_skin_benefits.png?v=1772546792">
+            <h3>Witch Hazel Toner</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 239</p><button (click)="cart.add({name:'Witch Hazel Toner', price:239, img:'https://ultrapurelabs.ie/cdn/shop/files/witch_hazel_skin_benefits.png?v=1772546792'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Aloe Toner',209,'https://mumuso.co.in/cdn/shop/files/Untitleddesign.png?v=1764844263&width=1500')">
+            <img src="https://mumuso.co.in/cdn/shop/files/Untitleddesign.png?v=1764844263&width=1500">
+            <h3>Aloe Toner</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 209</p><button (click)="cart.add({name:'Aloe Toner', price:209, img:'https://mumuso.co.in/cdn/shop/files/Untitleddesign.png?v=1764844263&width=1500'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Vitamin C Toner',279,'https://rukmini1.flixcart.com/image/1500/1500/xif0q/toner/h/e/j/120-skin-brightening-vitamin-c-toner-face-mist-for-glow-original-imahmn5p6zxsgztd.jpeg?q=70')">
+            <img src="https://rukmini1.flixcart.com/image/1500/1500/xif0q/toner/h/e/j/120-skin-brightening-vitamin-c-toner-face-mist-for-glow-original-imahmn5p6zxsgztd.jpeg?q=70">
+            <h3>Vitamin C Toner</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 279</p><button (click)="cart.add({name:'Vitamin C Toner', price:279, img:'https://rukmini1.flixcart.com/image/1500/1500/xif0q/toner/h/e/j/120-skin-brightening-vitamin-c-toner-face-mist-for-glow-original-imahmn5p6zxsgztd.jpeg?q=70'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Neem Toner',199,'https://www.htiexperts.com/wp-content/uploads/2023/07/ttt-5.jpg')">
+            <img src="https://www.htiexperts.com/wp-content/uploads/2023/07/ttt-5.jpg">
+            <h3>Neem Toner</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 199</p><button (click)="cart.add({name:'Neem Toner', price:199, img:'https://www.htiexperts.com/wp-content/uploads/2023/07/ttt-5.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Lavender Toner',259,'https://reynaturals.com/cdn/shop/files/tjhz2k0te169qmxlcyda.jpg?v=1739558597&width=1946')">
+            <img src="https://reynaturals.com/cdn/shop/files/tjhz2k0te169qmxlcyda.jpg?v=1739558597&width=1946">
+            <h3>Lavender Toner</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 259</p><button (click)="cart.add({name:'Lavender Toner', price:259, img:'https://reynaturals.com/cdn/shop/files/tjhz2k0te169qmxlcyda.jpg?v=1739558597&width=1946'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Rice Water Toner',269,'https://i0.wp.com/www.deirdramonet.com/wp-content/uploads/2024/04/IMG_1391-scaled.jpg?fit=731%2C1024&ssl=1')">
+            <img src="https://i0.wp.com/www.deirdramonet.com/wp-content/uploads/2024/04/IMG_1391-scaled.jpg?fit=731%2C1024&ssl=1">
+            <h3>Rice Water Toner</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 269</p><button (click)="cart.add({name:'Rice Water Toner', price:269, img:'https://i0.wp.com/www.deirdramonet.com/wp-content/uploads/2024/04/IMG_1391-scaled.jpg?fit=731%2C1024&ssl=1'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Toner'"
+            (click)="openProduct('Mint Toner',189,'https://earthoessentials.com/cdn/shop/files/8_1_14c88c18-1a27-41ac-8f7b-752200f40465_1080x.jpg?v=1682667429')">
+            <img src="https://earthoessentials.com/cdn/shop/files/8_1_14c88c18-1a27-41ac-8f7b-752200f40465_1080x.jpg?v=1682667429">
+            <h3>Mint Toner</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 189</p><button (click)="cart.add({name:'Mint Toner', price:189, img:'https://earthoessentials.com/cdn/shop/files/8_1_14c88c18-1a27-41ac-8f7b-752200f40465_1080x.jpg?v=1682667429'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+        <!-- ===== CREAM ===== -->
+        <div class="shop-card" *ngIf="filter==='All' || filter==='Cream'"
+            (click)="openProduct('Night Repair Cream',599,'https://sheshaayurveda.com/cdn/shop/files/Shesha_Ayurveda_rakta_chandan_cream_for_skin_brightening_and_pigmentation_care_1.png?v=1778162635&width=1445')">
+            <img src="https://sheshaayurveda.com/cdn/shop/files/Shesha_Ayurveda_rakta_chandan_cream_for_skin_brightening_and_pigmentation_care_1.png?v=1778162635&width=1445">
+            <h3>Night Repair Cream</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 599</p><button (click)="cart.add({name:'Night Repair Cream', price:599, img:'https://sheshaayurveda.com/cdn/shop/files/Shesha_Ayurveda_rakta_chandan_cream_for_skin_brightening_and_pigmentation_care_1.png?v=1778162635&width=1445'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Day Glow Cream',399,'https://m.media-amazon.com/images/I/51Mp9PAhqhL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/51Mp9PAhqhL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Day Glow Cream</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 399</p><button (click)="cart.add({name:'Day Glow Cream', price:399, img:'https://m.media-amazon.com/images/I/51Mp9PAhqhL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Under Eye Cream',449,'https://www.vilvahstore.com/cdn/shop/articles/benefits_of_under_eye_cream_f3acc481-262f-44ac-9c94-b53ac37f1d04.jpg?v=1773730059&width=2048')">
+            <img src="https://www.vilvahstore.com/cdn/shop/articles/benefits_of_under_eye_cream_f3acc481-262f-44ac-9c94-b53ac37f1d04.jpg?v=1773730059&width=2048">
+            <h3>Under Eye Cream</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 449</p><button (click)="cart.add({name:'Under Eye Cream', price:449, img:'https://www.vilvahstore.com/cdn/shop/articles/benefits_of_under_eye_cream_f3acc481-262f-44ac-9c94-b53ac37f1d04.jpg?v=1773730059&width=2048'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Anti-Aging Cream',649,'https://vedascure.in/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-09-at-10.46.54-AM-1.jpeg')">
+            <img src="https://vedascure.in/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-09-at-10.46.54-AM-1.jpeg">
+            <h3>Anti-Aging Cream</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 649</p><button (click)="cart.add({name:'Anti-Aging Cream', price:649, img:'https://vedascure.in/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-09-at-10.46.54-AM-1.jpeg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('BB Cream',349,'https://m.media-amazon.com/images/I/71jLmjmx0oL._AC_UF350,350_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/71jLmjmx0oL._AC_UF350,350_QL80_.jpg">
+            <h3>BB Cream</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 349</p><button (click)="cart.add({name:'BB Cream', price:349, img:'https://m.media-amazon.com/images/I/71jLmjmx0oL._AC_UF350,350_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Cold Cream',299,'https://purerootsherbals.in/cdn/shop/files/2_1_04d58fc6-2f09-4c90-909d-35caa713730d.webp?v=1789383160')">
+            <img src="https://purerootsherbals.in/cdn/shop/files/2_1_04d58fc6-2f09-4c90-909d-35caa713730d.webp?v=1789383160">
+            <h3>Cold Cream</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 299</p><button (click)="cart.add({name:'Cold Cream', price:299, img:'https://purerootsherbals.in/cdn/shop/files/2_1_04d58fc6-2f09-4c90-909d-35caa713730d.webp?v=1789383160'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Hand Cream',179,'https://media.thebodyshop.in/media/wysiwyg/Tips/b_17dec5.jpg')">
+            <img src="https://media.thebodyshop.in/media/wysiwyg/Tips/b_17dec5.jpg">
+            <h3>Hand Cream</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 179</p><button (click)="cart.add({name:'Hand Cream', price:179, img:'https://media.thebodyshop.in/media/wysiwyg/Tips/b_17dec5.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Body Cream',379,'https://www.brambleberry.com/on/demandware.static/-/Sites-brambleberry-master-catalog/default/dw4a88a7be/projectimages/PS000341-PS000360/PS000352_HyaluronicAcidBodyCream_main.jpg')">
+            <img src="https://www.brambleberry.com/on/demandware.static/-/Sites-brambleberry-master-catalog/default/dw4a88a7be/projectimages/PS000341-PS000360/PS000352_HyaluronicAcidBodyCream_main.jpg">
+            <h3>Body Cream</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 379</p><button (click)="cart.add({name:'Body Cream', price:379, img:'https://www.brambleberry.com/on/demandware.static/-/Sites-brambleberry-master-catalog/default/dw4a88a7be/projectimages/PS000341-PS000360/PS000352_HyaluronicAcidBodyCream_main.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Fairness Cream',429,'https://m.media-amazon.com/images/I/61Wj-dRwpwL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/61Wj-dRwpwL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Fairness Cream</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 429</p><button (click)="cart.add({name:'Fairness Cream', price:429, img:'https://m.media-amazon.com/images/I/61Wj-dRwpwL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Cream'"
+            (click)="openProduct('Hydra Cream',319,'https://m.media-amazon.com/images/I/51hd-9QpPLL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/51hd-9QpPLL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Hydra Cream</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 319</p><button (click)="cart.add({name:'Hydra Cream', price:319, img:'https://m.media-amazon.com/images/I/51hd-9QpPLL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+        <!-- ===== SUNSCREEN ===== -->
+        <div class="shop-card" *ngIf="filter==='All' || filter==='Sunscreen'"
+            (click)="openProduct('Sunscreen SPF 50',349,'https://www.drsheths.com/cdn/shop/files/1_f62072e6-9fda-488b-875f-cec0ad14e38d.jpg?v=1745474968')">
+            <img src="https://www.drsheths.com/cdn/shop/files/1_f62072e6-9fda-488b-875f-cec0ad14e38d.jpg?v=1745474968">
+            <h3>Sunscreen SPF 50</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 349</p><button (click)="cart.add({name:'Sunscreen SPF 50', price:349, img:'https://www.drsheths.com/cdn/shop/files/1_f62072e6-9fda-488b-875f-cec0ad14e38d.jpg?v=1745474968'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Sunscreen SPF 30',299,'https://images-static.nykaa.com/media/catalog/product/1/7/1757df78907122008407_02.jpg?tr=w-500')">
+            <img src="https://images-static.nykaa.com/media/catalog/product/1/7/1757df78907122008407_02.jpg?tr=w-500">
+            <h3>Sunscreen SPF 30</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 299</p><button (click)="cart.add({name:'Sunscreen SPF 30', price:299, img:'https://images-static.nykaa.com/media/catalog/product/1/7/1757df78907122008407_02.jpg?tr=w-500'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Matte Sunscreen',379,'https://m.media-amazon.com/images/I/61zYeP3KTBL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/61zYeP3KTBL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Matte Sunscreen</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 379</p><button (click)="cart.add({name:'Matte Sunscreen', price:379, img:'https://m.media-amazon.com/images/I/61zYeP3KTBL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Gel Sunscreen',329,'https://www.dabeauty.in/cdn/shop/files/ADBD46AB-130E-497A-BE93-E320E764B4A7.jpg?v=1778582112')">
+            <img src="https://www.dabeauty.in/cdn/shop/files/ADBD46AB-130E-497A-BE93-E320E764B4A7.jpg?v=1778582112">
+            <h3>Gel Sunscreen</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 329</p><button (click)="cart.add({name:'Gel Sunscreen', price:329, img:'https://www.dabeauty.in/cdn/shop/files/ADBD46AB-130E-497A-BE93-E320E764B4A7.jpg?v=1778582112'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Mineral Sunscreen',399,'https://www.lashika.in/cdn/shop/files/1_544bcc3d-7504-4593-84cd-3ec6ce93667e.png?v=1776671734&width=1500')">
+            <img src="https://www.lashika.in/cdn/shop/files/1_544bcc3d-7504-4593-84cd-3ec6ce93667e.png?v=1776671734&width=1500">
+            <h3>Mineral Sunscreen</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 399</p><button (click)="cart.add({name:'Mineral Sunscreen', price:399, img:'https://www.lashika.in/cdn/shop/files/1_544bcc3d-7504-4593-84cd-3ec6ce93667e.png?v=1776671734&width=1500'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Spray Sunscreen',449,'https://cdn01.pharmeasy.in/dam/products_otc/P36010/water-resistant-oil-free-sunscreen-spray-spf-50-7-1672663264.jpg?dim=768x585&q=100')">
+            <img src="https://cdn01.pharmeasy.in/dam/products_otc/P36010/water-resistant-oil-free-sunscreen-spray-spf-50-7-1672663264.jpg?dim=768x585&q=100">
+            <h3>Spray Sunscreen</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 449</p><button (click)="cart.add({name:'Spray Sunscreen', price:449, img:'https://cdn01.pharmeasy.in/dam/products_otc/P36010/water-resistant-oil-free-sunscreen-spray-spf-50-7-1672663264.jpg?dim=768x585&q=100'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Tinted Sunscreen',419,'https://m.media-amazon.com/images/I/619c7jYHRaL._AC_UF350,350_QL50_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/619c7jYHRaL._AC_UF350,350_QL50_.jpg">
+            <h3>Tinted Sunscreen</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 419</p><button (click)="cart.add({name:'Tinted Sunscreen', price:419, img:'https://m.media-amazon.com/images/I/619c7jYHRaL._AC_UF350,350_QL50_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Kids Sunscreen',279,'https://m.media-amazon.com/images/I/61hz2vtplYL._AC_UF1000,1000_QL80_.jpg')">
+            <img src="https://m.media-amazon.com/images/I/61hz2vtplYL._AC_UF1000,1000_QL80_.jpg">
+            <h3>Kids Sunscreen</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 279</p><button (click)="cart.add({name:'Kids Sunscreen', price:279, img:'https://m.media-amazon.com/images/I/61hz2vtplYL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Waterproof Sunscreen',469,'https://7daysnatural.in/cdn/shop/files/Sunblock_Aqua_Gel_Cream.jpg?v=1786100637&width=1780')">
+            <img src="https://7daysnatural.in/cdn/shop/files/Sunblock_Aqua_Gel_Cream.jpg?v=1786100637&width=1780">
+            <h3>Waterproof Sunscreen</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 469</p><button (click)="cart.add({name:'Waterproof Sunscreen', price:469, img:'https://7daysnatural.in/cdn/shop/files/Sunblock_Aqua_Gel_Cream.jpg?v=1786100637&width=1780'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+        <div class="shop-card" *ngIf="filter==='Sunscreen'"
+            (click)="openProduct('Daily Sunscreen',289,'https://mamaearth.in/cdn/shop/files/vitamin_c_fw_50g_2.jpg?v=1777972812&width=559')">
+            <img src="https://mamaearth.in/cdn/shop/files/vitamin_c_fw_50g_2.jpg?v=1777972812&width=559">
+            <h3>Daily Sunscreen</h3>
+            <div class="stars">★★★★☆</div>
+            <p>Rs 289</p><button (click)="cart.add({name:'Daily Sunscreen', price:289, img:'https://mamaearth.in/cdn/shop/files/vitamin_c_fw_50g_2.jpg?v=1777972812&width=559'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+        <!-- ===== DEW AANI ROSE ===== -->
+        <div class="shop-card" *ngIf="filter==='All' || filter==='Moisturizer'"
+            (click)="openProduct('Dew Moisturizer',299,'https://www.dotandkey.com/cdn/shop/files/1_copy_3_large.jpg?v=1765285317')">
+            <img src="https://www.dotandkey.com/cdn/shop/files/1_copy_3_large.jpg?v=1765285317">
+            <h3>Dew Moisturizer</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 299</p><button (click)="cart.add({name:'Dew Moisturizer', price:299, img:'https://www.dotandkey.com/cdn/shop/files/1_copy_3_large.jpg?v=1765285317'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+        <div class="shop-card" *ngIf="filter==='All' || filter==='Toner'"
+            (click)="openProduct('Rose Glow Toner',249,'https://aulilifestyle.com/cdn/shop/files/1stimage_47b73c60-5f92-4071-80e0-7ffda18b23fc.jpg?v=1776432654&width=1500')">
+            <img src="https://aulilifestyle.com/cdn/shop/files/1stimage_47b73c60-5f92-4071-80e0-7ffda18b23fc.jpg?v=1776432654&width=1500">
+            <h3>Rose Glow Toner</h3>
+            <div class="stars">★★★★★</div>
+            <p>Rs 249</p><button (click)="cart.add({name:'Rose Glow Toner', price:249, img:'https://aulilifestyle.com/cdn/shop/files/1stimage_47b73c60-5f92-4071-80e0-7ffda18b23fc.jpg?v=1776432654&width=1500'}); $event.stopPropagation()">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <!-- POPUP -->
+    <div class="popup-bg" *ngIf="selected" (click)="selected = null">
+        <div class="popup-box" (click)="$event.stopPropagation()">
+            <span class="popup-close" (click)="selected = null">✕</span>
+            <img [src]="selected.img">
+            <h2>{{selected.name}}</h2>
+            <p class="popup-price">Rs {{selected.price}}</p>
+            <p class="popup-desc">Dermatologist tested • 100% Natural • For all skin types.</p>
+            <button class="btn-pink" (click)="cart.add(selected); selected = null">Add to Cart - Rs {{selected.price}}</button>
+        </div>
+    </div>
+</div>

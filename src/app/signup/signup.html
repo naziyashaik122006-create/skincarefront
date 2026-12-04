@@ -1,0 +1,14 @@
+<div class="login-wrap">
+    <div class="login-box">
+        <h2>Create Account ✨</h2>
+        <p class="login-sub">Join SKINORA Family</p>
+        <label>Full Name</label>
+        <input type="text" [(ngModel)]="name" placeholder="Enter your name" />
+        <label>Email</label>
+        <input type="email" [(ngModel)]="email" placeholder="Enter your email" />
+        <label>Password</label>
+        <input type="password" [(ngModel)]="password" placeholder="Create password" />
+        <button (click)="signup()">Create Account</button>
+        <p class="signup-link">Already have account? <span (click)="goLogin()">Login</span></p>
+    </div>
+</div>

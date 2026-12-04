@@ -1,0 +1,121 @@
+<div class="home-wrap">
+
+    <!-- HERO -->
+    <div class="hero-new">
+        <div class="hero-left">
+            <h1>Reveal Your <br>Natural Glow</h1>
+            <p>Clean Dermatologist Tested Skincare</p>
+            <div class="hero-btns">
+                <button class="btn-pink-new" (click)="go.emit('shop')">Shop Now</button>
+                <button class="btn-white-new" (click)="go.emit('quiz')">Take Skin Test</button>
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="https://img.forestessentialsindia.com/blog/wp-content/uploads/2021/12/1-1.jpg" alt="Glow Girl">
+        </div>
+    </div>
+
+    <!-- BEST SELLERS - 12 PRODUCTS -->
+    <div class="best-section">
+        <h2>Best Sellers</h2>
+        <div class="best-grid">
+            <div class="best-card"
+                (click)="openProduct('Hydra Face Wash',199,'https://m.media-amazon.com/images/I/61pR3buOOkL._AC_UF1000,1000_QL80_.jpg')">
+                <img src="https://m.media-amazon.com/images/I/61pR3buOOkL._AC_UF1000,1000_QL80_.jpg">
+                <h3>Hydra Face Wash</h3>
+                <p>Rs 199</p><button (click)="cart.add({name:'Hydra Face Wash', price:199, img:'https://m.media-amazon.com/images/I/61pR3buOOkL._AC_UF1000,1000_QL80_.jpg'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Vitamin C Serum',499,'https://juicychemistry.com/cdn/shop/files/10_VitaminC_EGCG_1500x1500px_1_81da9493-3a47-430a-8f72-cf146443feec.jpg?v=1783352834&width=1500')">
+                <img src="https://juicychemistry.com/cdn/shop/files/10_VitaminC_EGCG_1500x1500px_1_81da9493-3a47-430a-8f72-cf146443feec.jpg?v=1783352834&width=1500">
+                <h3>Vitamin C Serum</h3>
+                <p>Rs 499</p><button (click)="cart.add({name:'Vitamin C Serum', price:499, img:'https://juicychemistry.com/cdn/shop/files/10_VitaminC_EGCG_1500x1500px_1_81da9493-3a47-430a-8f72-cf146443feec.jpg?v=1783352834&width=1500'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Dew Moisturizer',299,'https://plumgoodness.com/cdn/shop/files/Listing_1st_Tile_HA_Gel_1001x1001_px.webp?v=1776773736&width=1024')">
+                <img src="https://plumgoodness.com/cdn/shop/files/Listing_1st_Tile_HA_Gel_1001x1001_px.webp?v=1776773736&width=1024">
+                <h3>Dew Moisturizer</h3>
+                <p>Rs 299</p><button (click)="cart.add({name:'Dew Moisturizer', price:299, img:'https://plumgoodness.com/cdn/shop/files/Listing_1st_Tile_HA_Gel_1001x1001_px.webp?v=1776773736&width=1024'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Rose Glow Toner',249,'https://7daysnatural.in/cdn/shop/files/7DAYSNATURALROSEGLOWFACETONER.jpg?v=1782903869&width=1200')">
+                <img src="https://7daysnatural.in/cdn/shop/files/7DAYSNATURALROSEGLOWFACETONER.jpg?v=1782903869&width=1200">
+                <h3>Rose Glow Toner</h3>
+                <p>Rs 249</p><button (click)="cart.add({name:'Rose Glow Toner', price:249, img:'https://7daysnatural.in/cdn/shop/files/7DAYSNATURALROSEGLOWFACETONER.jpg?v=1782903869&width=1200'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Aloe Vera Gel',179,'https://rukmini1.flixcart.com/image/1500/1500/xif0q/skin-treatment/h/p/t/130-pure-organic-aloe-vera-gel-deep-moisturizer-for-face-hair-original-imah7pf6ebcyyqpz.jpeg?q=70')">
+                <img src="https://rukmini1.flixcart.com/image/1500/1500/xif0q/skin-treatment/h/p/t/130-pure-organic-aloe-vera-gel-deep-moisturizer-for-face-hair-original-imah7pf6ebcyyqpz.jpeg?q=70">
+                <h3>Aloe Vera Gel</h3>
+                <p>Rs 179</p><button (click)="cart.add({name:'Aloe Vera Gel', price:179, img:'https://rukmini1.flixcart.com/image/1500/1500/xif0q/skin-treatment/h/p/t/130-pure-organic-aloe-vera-gel-deep-moisturizer-for-face-hair-original-imah7pf6ebcyyqpz.jpeg?q=70'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Night Repair Cream',599,'https://heavenlyhome.in/wp-content/uploads/2023/09/Night-Repair-cream-1-PhotoRoom-1-1.webp')">
+                <img src="https://heavenlyhome.in/wp-content/uploads/2023/09/Night-Repair-cream-1-PhotoRoom-1-1.webp">
+                <h3>Night Repair Cream</h3>
+                <p>Rs 599</p><button (click)="cart.add({name:'Night Repair Cream', price:599, img:'https://heavenlyhome.in/wp-content/uploads/2023/09/Night-Repair-cream-1-PhotoRoom-1-1.webp'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Sunscreen SPF 50',349,'https://www.aaryanveda.in/cdn/shop/files/SPF50-3.jpg?v=1773660945')">
+                <img src="https://www.aaryanveda.in/cdn/shop/files/SPF50-3.jpg?v=1773660945">
+                <h3>Sunscreen SPF 50</h3>
+                <p>Rs 349</p><button (click)="cart.add({name:'Sunscreen SPF 50', price:349, img:'https://www.aaryanveda.in/cdn/shop/files/SPF50-3.jpg?v=1773660945'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Charcoal Face Mask',399,'https://7daysnatural.in/cdn/shop/files/7DAYSNATURALCHARCOALPEELOFFMASK.jpg?v=1782901551')">
+                <img src="https://7daysnatural.in/cdn/shop/files/7DAYSNATURALCHARCOALPEELOFFMASK.jpg?v=1782901551">
+                <h3>Charcoal Face Mask</h3>
+                <p>Rs 399</p><button (click)="cart.add({name:'Charcoal Face Mask', price:399, img:'https://7daysnatural.in/cdn/shop/files/7DAYSNATURALCHARCOALPEELOFFMASK.jpg?v=1782901551'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Lip Scrub - Rose',149,'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5iGJYKOAKpSRWe9wDOBXnHZHg-WI0hgUfKHrou5yKnfvWHiW5BSkQ5dk&s=10')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5iGJYKOAKpSRWe9wDOBXnHZHg-WI0hgUfKHrou5yKnfvWHiW5BSkQ5dk&s=10">
+                <h3>Lip Scrub - Rose</h3>
+                <p>Rs 149</p><button (click)="cart.add({name:'Lip Scrub - Rose', price:149, img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5iGJYKOAKpSRWe9wDOBXnHZHg-WI0hgUfKHrou5yKnfvWHiW5BSkQ5dk&s=10'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Under Eye Cream',449,'https://magicaljar.com/wp-content/uploads/2021/03/Magical-Jar-Eye-cream.webp')">
+                <img src="https://magicaljar.com/wp-content/uploads/2021/03/Magical-Jar-Eye-cream.webp">
+                <h3>Under Eye Cream</h3>
+                <p>Rs 449</p><button (click)="cart.add({name:'Under Eye Cream', price:449, img:'https://magicaljar.com/wp-content/uploads/2021/03/Magical-Jar-Eye-cream.webp'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Glow Face Oil',549,'https://pichora.in/cdn/shop/files/2ED85F08-F3F3-481B-A2D0-AA74E7056CF6.png?v=1784090496&width=1445')">
+                <img src="https://pichora.in/cdn/shop/files/2ED85F08-F3F3-481B-A2D0-AA74E7056CF6.png?v=1784090496&width=1445">
+                <h3>Glow Face Oil</h3>
+                <p>Rs 549</p><button (click)="cart.add({name:'Glow Face Oil', price:549, img:'https://pichora.in/cdn/shop/files/2ED85F08-F3F3-481B-A2D0-AA74E7056CF6.png?v=1784090496&width=1445'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+            <div class="best-card"
+                (click)="openProduct('Body Lotion - Shea',279,'https://rukmini1.flixcart.com/image/1500/1500/xif0q/moisturizer-cream/j/s/o/300-almond-shea-butter-bodylotion-hydration-moisturizing-original-imahrzdycpzehtff.jpeg?q=70')">
+                <img src="https://rukmini1.flixcart.com/image/1500/1500/xif0q/moisturizer-cream/j/s/o/300-almond-shea-butter-bodylotion-hydration-moisturizing-original-imahrzdycpzehtff.jpeg?q=70">
+                <h3>Body Lotion - Shea</h3>
+                <p>Rs 279</p><button (click)="cart.add({name:'Body Lotion - Shea', price:279, img:'https://rukmini1.flixcart.com/image/1500/1500/xif0q/moisturizer-cream/j/s/o/300-almond-shea-butter-bodylotion-hydration-moisturizing-original-imahrzdycpzehtff.jpeg?q=70'}); $event.stopPropagation()">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup-bg" *ngIf="selected" (click)="selected = null">
+        <div class="popup-box" (click)="$event.stopPropagation()">
+            <span class="popup-close" (click)="selected = null">✕</span>
+            <img [src]="selected.img">
+            <h2>{{selected.name}}</h2>
+            <p class="popup-price">Rs {{selected.price}}</p>
+            <p class="popup-desc">Dermatologist tested • 100% Natural • For all skin types. Glow sathi best product!</p>
+            <button class="btn-pink-new" (click)="cart.add(selected); selected = null">Add to Cart - Rs {{selected.price}}</button>
+        </div>
+    </div>
+
+    <!-- ABOUT + QUIZ -->
+    <div class="bottom-grid">
+        <div class="bottom-box">
+            <h3>About SKINORA</h3>
+            <p>We craft clean, dermatologist-tested skincare made with natural ingredients for radiant, healthy skin - made for Indian skin, cruelty-free & sustainable.</p>
+        </div>
+        <div class="bottom-box">
+            <h3>Skin Test quiz</h3>
+            <p>Not sure what your skin needs? Take our 2-min Skin Test for a personalized routine.</p>
+            <button class="btn-pink-new small" (click)="go.emit('quiz')">Start Quiz →</button>
+        </div>
+    </div>
+
+</div>

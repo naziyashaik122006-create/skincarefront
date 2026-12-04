@@ -1,0 +1,156 @@
+.quiz-wrap {
+    background: linear-gradient(180deg, #fff5f7 0%, #ffe0e8 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    flex: 1;
+    width: 100%;
+}
+
+
+.quiz-box {
+    background: white;
+    width: 720px;
+    max-width: 100%;
+    border-radius: 22px;
+    padding: 40px 35px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(255, 90, 138, 0.18);
+    border: 1px solid #ffe0e8;
+}
+
+.badge {
+    background: #ffeef2;
+    color: #ff5a8a;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 7px 14px;
+    border-radius: 20px;
+}
+
+.quiz-box h2 {
+    font-size: 32px;
+    color: #222;
+    margin: 16px 0 8px
+}
+
+.pink {
+    color: #ff5a8a
+}
+
+.sub {
+    color: #888;
+    font-size: 14px;
+    margin: 0 0 20px
+}
+
+.progress-bar {
+    height: 8px;
+    background: #ffeef2;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 0 auto;
+    max-width: 400px
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ff5a8a, #ff8fab);
+    border-radius: 20px;
+    transition: 0.4s
+}
+
+.step {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #aaa
+}
+
+.q-text {
+    font-size: 19px;
+    font-weight: 600;
+    color: #333;
+    margin: 22px 0
+}
+
+.opt-row {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 450px;
+    margin: 0 auto
+}
+
+.opt-row button {
+    background: #fff5f7;
+    border: 1.5px solid #ffe0e8;
+    padding: 15px 18px;
+    border-radius: 14px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.opt-row button:hover {
+    background: #ff5a8a;
+    color: white;
+    border-color: #ff5a8a;
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(255, 90, 138, 0.30);
+}
+
+.result-emoji {
+    font-size: 50px
+}
+
+.result-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa;
+    font-weight: 800;
+    margin-top: 10px
+}
+
+.result-desc {
+    color: #555;
+    margin: 12px 0;
+    line-height: 1.6;
+    font-size: 15px
+}
+
+.result-rec {
+    background: #fff5f7;
+    border: 1px dashed #ff5a8a;
+    padding: 16px;
+    border-radius: 14px;
+    margin: 18px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.result-rec span {
+    font-size: 12px;
+    color: #ff5a8a
+}
+
+.result-rec b {
+    font-size: 17px;
+    color: #222
+}
+
+.retry {
+    background: linear-gradient(90deg, #ff5a8a, #ff8fab);
+    color: white;
+    border: none;
+    padding: 13px 32px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 0 8px 20px rgba(255, 90, 138, 0.35);
+}

@@ -1,0 +1,28 @@
+<div class="cart-page">
+  <h2>🛒 Your Cart</h2>
+
+  <p *ngIf="cartItems.length === 0" class="empty">Cart is empty!! 😢<br>Add something from the shop!</p>
+
+  <div class="cart-item" *ngFor="let item of cartItems; let i = index">
+    <img [src]="item.img" alt="{{item.name}}">
+
+    <div class="info">
+      <h3>{{item.name}}</h3>
+      <p>₹{{item.price}}</p>
+    </div>
+
+    <div class="qty">
+      <button (click)="decrease(item)">-</button>
+      <span>{{item.qty}}</span>
+      <button (click)="increase(item)">+</button>
+    </div>
+
+    <b>₹{{item.price * item.qty}}</b>
+    <button class="remove-btn" (click)="remove(i)">❌</button>
+  </div>
+
+  <div *ngIf="cartItems.length > 0" class="summary">
+    <h3>Total: ₹{{total}}</h3>
+    <button (click)="checkout()">Checkout 💖</button>
+  </div>
+</div>

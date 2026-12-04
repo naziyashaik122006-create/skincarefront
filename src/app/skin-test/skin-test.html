@@ -1,0 +1,35 @@
+<div class="quiz-wrap">
+    <div class="quiz-box">
+
+        <div *ngIf="!done">
+            <span class="badge">✨ FREE SKIN TEST</span>
+            <h2>Know Your <span class="pink">Skin Type</span></h2>
+            <p class="sub">Find your perfect routine in just 2 minutes!</p>
+            <div class="progress-bar">
+                <div class="progress-fill" [style.width.%]="((current+1)/questions.length)*100"></div>
+            </div>
+            <p class="step">Question {{ current + 1 }} / {{ questions.length }}</p>
+
+            <p class="q-text">{{ questions[current].q }}</p>
+
+            <div class="opt-row">
+                <button *ngFor="let o of questions[current].options" (click)="next(o)">
+                    {{ o }}
+                </button>
+            </div>
+        </div>
+
+        <div *ngIf="done" class="result-box">
+            <div class="result-emoji">✨</div>
+            <p class="result-label">YOUR SKIN TYPE IS</p>
+            <h2><span class="pink">{{ result }}</span></h2>
+            <p class="result-desc">{{ resultDesc }}</p>
+            <div class="result-rec">
+                <span>✨ Best For You</span>
+                <b>{{ recommend }}</b>
+            </div>
+            <button class="retry" (click)="restart()">🔄 Retry Test</button>
+        </div>
+
+    </div>
+</div>
