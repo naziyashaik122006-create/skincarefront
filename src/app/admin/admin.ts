@@ -49,7 +49,7 @@ export class AdminComponent implements OnInit {
     });
   }
 
-  deleteProduct(id: number) {
+  deleteProduct(id: any) {
     if (!confirm('Delete karaycha ka?')) return;
     this.api.deleteProduct(id).subscribe(() => this.loadAll());
   }

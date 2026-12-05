@@ -93,7 +93,7 @@
                 <div class="prod-card" *ngFor="let p of products">
                     <img [src]="p.image || p.img" alt="">
                     <b>{{ p.name }}</b><br>₹ {{ p.price | number }}<br><br>
-                    <button class="del" (click)="deleteProduct(p.id)">Delete</button>
+                    <button class="del" (click)="deleteProduct(p._id || p.id)">Delete</button>
                 </div>
             </div>
             <p *ngIf="products.length===0">No products yet. Add one above! 💖</p>
