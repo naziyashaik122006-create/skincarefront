@@ -104,12 +104,17 @@
             <div class="box">
                 <table>
                     <tr>
+                        <th>Photo</th>
                         <th>Name</th>
                         <th>Email</th>
+                        <th>Phone</th>
                     </tr>
                     <tr *ngFor="let c of customers">
+                        <td><img [src]="c.img || 'https://i.pravatar.cc/100?img=12'"
+                                style="width:45px;height:45px;border-radius:50%;object-fit:cover;"></td>
                         <td>{{ c.name }}</td>
                         <td>{{ c.email }}</td>
+                        <td>{{ c.phone || '-' }}</td>
                     </tr>
                 </table>
                 <p *ngIf="customers.length===0">No customers yet.</p>

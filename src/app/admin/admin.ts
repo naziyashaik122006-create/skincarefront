@@ -28,7 +28,19 @@ export class AdminComponent implements OnInit {
   loadAll() {
     this.api.getProducts().subscribe((d: any) => this.products = d);
     this.api.getOrders().subscribe((d: any) => this.orders = d);
-    this.customers = JSON.parse(localStorage.getItem('skinora_users') || '[]');
+
+    // Customers - jar koni Register kela nasel tar demo dakhva
+    const saved = JSON.parse(localStorage.getItem('skinora_users') || '[]');
+    if (saved.length > 0) {
+      this.customers = saved;
+    } else {
+      this.customers = [
+        { name: 'Priya Sharma', email: 'priya@gmail.com', phone: '9876543210', img: 'https://i.pravatar.cc/100?img=47' },
+        { name: 'Sneha Patil', email: 'sneha@gmail.com', phone: '9765432108', img: 'https://i.pravatar.cc/100?img=32' },
+        { name: 'Anjali Desai', email: 'anjali@gmail.com', phone: '9654321097', img: 'https://i.pravatar.cc/100?img=45' },
+        { name: 'Rutuja Jadhav', email: 'rutuja@gmail.com', phone: '9543210986', img: 'https://i.pravatar.cc/100?img=44' }
+      ];
+    }
     this.messages = JSON.parse(localStorage.getItem('skinora_messages') || '[]');
   }
 
