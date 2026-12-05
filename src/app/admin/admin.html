@@ -91,9 +91,8 @@
             </form>
             <div class="prod-grid">
                 <div class="prod-card" *ngFor="let p of products">
-                    <img [src]="p.img" alt="">
+                    <img [src]="p.image" alt="">
                     <b>{{ p.name }}</b><br>₹ {{ p.price | number }}<br><br>
-                    <!-- ITHECH FIX KELA - i chya jaghi p.id -->
                     <button class="del" (click)="deleteProduct(p.id)">Delete</button>
                 </div>
             </div>
@@ -107,10 +106,12 @@
                     <tr>
                         <th>Name</th>
                         <th>Email</th>
+                        <th>Phone</th>
                     </tr>
                     <tr *ngFor="let c of customers">
                         <td>{{ c.name }}</td>
                         <td>{{ c.email }}</td>
+                        <td>{{ c.phone }}</td>
                     </tr>
                 </table>
                 <p *ngIf="customers.length===0">No customers yet.</p>
