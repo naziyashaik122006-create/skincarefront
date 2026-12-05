@@ -47,7 +47,7 @@ export class ContactComponent {
     }
 
     // Fakt Backend la Message pathavto - WhatsApp Nahi!
-    fetch('http://localhost:5000/api/messages', {
+    fetch('https://skincare-r887.onrender.com', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ name: name, email: email, message: msg })

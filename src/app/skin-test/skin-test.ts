@@ -48,7 +48,7 @@ export class SkinTestComponent {
     }
 
     // --- HECH MAIN FIX AHE - Quiz Backend la Save ---
-    fetch('http://localhost:5000/api/quiz', {
+    fetch('https://skincare-r887.onrender.com', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({

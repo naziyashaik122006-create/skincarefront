@@ -21,7 +21,7 @@ export class SignupComponent {
             return;
         }
         // Backend la pathav - Atlas madhe save hoil
-        fetch('http://localhost:5000/api/signup', {
+        fetch('https://skincare-r887.onrender.com', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ name: this.name, email: this.email, password: this.password })
