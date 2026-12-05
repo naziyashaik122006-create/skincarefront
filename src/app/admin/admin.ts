@@ -40,7 +40,8 @@ export class AdminComponent implements OnInit {
 
   addProduct() {
     if (!this.newName || !this.newPrice) return;
-    const p = { name: this.newName, price: this.newPrice, image: this.newImg || 'https://via.placeholder.com/200', category: this.newCat };
+    const imgUrl = this.newImg || 'https://via.placeholder.com/200';
+    const p = { name: this.newName, price: this.newPrice, image: imgUrl, img: imgUrl, category: this.newCat, cat: this.newCat };
     this.api.addProduct(p).subscribe(() => {
       alert('Product Save Zala! 💖');
       this.newName = ''; this.newPrice = null; this.newImg = '';
