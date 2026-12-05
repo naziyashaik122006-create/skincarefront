@@ -3,7 +3,7 @@ import { HttpClient } from '@angular/common/http';
 
 @Injectable({ providedIn: 'root' })
 export class ApiService {
-    base = 'http://localhost:5000/api';
+    base = 'https://skincare-r887.onrender.com/api';
     constructor(private http: HttpClient) { }
     getProducts() { return this.http.get<any[]>(this.base + '/products'); }
     addProduct(p: any) { return this.http.post(this.base + '/products', p); }
