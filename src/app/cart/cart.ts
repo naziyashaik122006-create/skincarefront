@@ -35,7 +35,7 @@ export class CartComponent {
       phone: '9876543210'
     };
 
-    fetch('https://skincare-r887.onrender.com', {
+    fetch('https://skincare-r887.onrender.com/api/orders', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(orderData)
